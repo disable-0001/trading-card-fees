@@ -1,6 +1,6 @@
 # Trading card fees: Cardmarket, CardTrader, TCGplayer and eBay
 
-What does a card seller keep on each marketplace? Use the calculator: [English](https://disable-0001.github.io/trading-card-fees/), [Deutsch](https://disable-0001.github.io/trading-card-fees/de/), [Français](https://disable-0001.github.io/trading-card-fees/fr/), [Español](https://disable-0001.github.io/trading-card-fees/es/), [Italiano](https://disable-0001.github.io/trading-card-fees/it/).
+What does a card seller keep on each marketplace? Use the calculator: [English](https://disable-0001.github.io/trading-card-fees/), [Deutsch](https://disable-0001.github.io/trading-card-fees/de/), [Français](https://disable-0001.github.io/trading-card-fees/fr/), [Español](https://disable-0001.github.io/trading-card-fees/es/), [Italiano](https://disable-0001.github.io/trading-card-fees/it/), [Nederlands](https://disable-0001.github.io/trading-card-fees/nl/), [Polski](https://disable-0001.github.io/trading-card-fees/pl/), [Português](https://disable-0001.github.io/trading-card-fees/pt/).
 
 We read the fees on the pages of the marketplaces on 26 December 2026.
 
