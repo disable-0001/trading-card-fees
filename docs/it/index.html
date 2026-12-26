@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commissioni per vendere carte: Cardmarket, CardTrader, TCGplayer, eBay</title>
+<meta name="description" content="Inserisci il prezzo di una carta e guarda quanto ti resta su Cardmarket, CardTrader, TCGplayer ed eBay. Per Pokémon, Magic, Yu-Gi-Oh! e altri giochi di carte.">
+<link rel="canonical" href="https://disable-0001.github.io/trading-card-fees/it/">
+<link rel="alternate" hreflang="en" href="https://disable-0001.github.io/trading-card-fees/">
+<link rel="alternate" hreflang="de" href="https://disable-0001.github.io/trading-card-fees/de/">
+<link rel="alternate" hreflang="fr" href="https://disable-0001.github.io/trading-card-fees/fr/">
+<link rel="alternate" hreflang="es" href="https://disable-0001.github.io/trading-card-fees/es/">
+<link rel="alternate" hreflang="it" href="https://disable-0001.github.io/trading-card-fees/it/">
+<link rel="alternate" hreflang="x-default" href="https://disable-0001.github.io/trading-card-fees/">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Commissioni per vendere carte: Cardmarket, CardTrader, TCGplayer, eBay","url":"https://disable-0001.github.io/trading-card-fees/it/","description":"Inserisci il prezzo di una carta e guarda quanto ti resta su Cardmarket, CardTrader, TCGplayer ed eBay. Per Pokémon, Magic, Yu-Gi-Oh! e altri giochi di carte.","inLanguage":"it","applicationCategory":"FinanceApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"creator":{"@type":"Organization","name":"RestocksAIO","url":"https://restock.gg/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Conviene di più vendere su Cardmarket o su CardTrader?","acceptedAnswer":{"@type":"Answer","text":"La commissione più bassa è quella di Cardmarket: 5% per articolo, IVA inclusa, arrotondata al centesimo superiore e al massimo 100 € per articolo. CardTrader trattiene il 5,3% sulla vendita diretta e aggiunge l’IVA: con IVA al 22%, il venditore paga circa il 6,5%. CardTrader Zero costa il 7,3% più IVA, circa l’8,9%."}},{"@type":"Question","name":"Quanto costa CardTrader 1-Day Ready?","acceptedAnswer":{"@type":"Answer","text":"Per gli articoli caricati dal 1° dicembre 2026 la commissione dipende dal prezzo: 41% da 0,21 € a 1 €, 25% fino a 2 €, 16,5% fino a 5 €, 13% fino a 10 € e 9% oltre i 10 €, più IVA. Una carta da 1 € costa 0,50 € di commissione. Le carte da 0,20 € o meno non sono accettate."}},{"@type":"Question","name":"Negli Stati Uniti costa meno TCGplayer o eBay?","acceptedAnswer":{"@type":"Answer","text":"Senza spedizione e imposta di vendita, fino a 10 $ costano uguale: 13,25% più 0,30 $. Oltre i 10 $ eBay aggiunge 0,40 $ invece di 0,30 $. eBay applica il 13,25% anche a spedizione e imposta, TCGplayer solo il 2,5%. TCGplayer limita la commissione a 75 $ per prodotto."}},{"@type":"Question","name":"Ha senso vendere carte di valore molto basso?","acceptedAnswer":{"@type":"Answer","text":"Su Cardmarket e CardTrader la commissione minima è 0,01 €, quindi una carta da 0,10 € paga il 10%. Su TCGplayer ed eBay il problema sono gli 0,30 $ per ordine: di una sola carta da 0,35 $ non resta nulla. Venti carte da 1 $ costano 2,95 $ in un solo ordine su TCGplayer e 8,60 $ in venti ordini."}},{"@type":"Question","name":"Dove posso vendere carte senza commissione?","acceptedAnswer":{"@type":"Answer","text":"I venditori privati non pagano commissioni di vendita su eBay.de all’interno della Germania. Opzioni aggiuntive, annunci e vendite in altri Paesi possono avere un costo."}},{"@type":"Question","name":"E se vendevo già su CardTrader prima di marzo 2026?","acceptedAnswer":{"@type":"Answer","text":"I venditori attivi dell’UE pagano il 5,0% sulla vendita diretta e il 7,0% su CardTrader Zero, più IVA, fino al 31 dicembre 2026."}}]}]</script>
+</head>
+<body>
+<nav><a href=".././" lang="en" hreflang="en">English</a> <a href="../de/" lang="de" hreflang="de">Deutsch</a> <a href="../fr/" lang="fr" hreflang="fr">Français</a> <a href="../es/" lang="es" hreflang="es">Español</a> <b>Italiano</b></nav>
+<main>
+<h1>Quanto resta a chi vende carte su ogni sito?</h1>
+<p>Di una carta da 1 €, al venditore restano 0,95 € su Cardmarket e 0,94 € in una vendita diretta su CardTrader. Negli Stati Uniti, TCGplayer ed eBay trattengono 0,43 $ ciascuno su una carta da 1 $, perché entrambi aggiungono almeno 0,30 $ per ordine. Abbiamo letto tutte le commissioni sulle pagine dei quattro siti il 26 dicembre 2026.</p>
+<form id="f" onsubmit="return false">
+<label>Prezzo di una carta<input name="p" inputmode="decimal" value="2,50"></label>
+<label>Carte nell’ordine<input name="n" inputmode="numeric" value="1"></label>
+<label>IVA sulla commissione CardTrader, %<input name="v" inputmode="decimal" value="22"></label>
+<label>Spedizione pagata dall’acquirente (solo USA)<input name="s" inputmode="decimal" value="0"></label>
+<label>Imposta di vendita dell’acquirente, % (solo USA)<input name="t" inputmode="decimal" value="0"></label>
+</form>
+<div aria-live="polite">
+<h2>Europa, in euro</h2>
+<div class="scroll"><table id="eu"><thead><tr><th>Sito</th><th class="h">Commissione</th><th class="h">Ti restano</th><th class="h">Commissione in %</th></tr></thead><tbody></tbody></table></div>
+<h2>Stati Uniti, in dollari</h2>
+<div class="scroll"><table id="us"><thead><tr><th>Sito</th><th class="h">Commissione</th><th class="h">Ti restano</th><th class="h">Commissione in %</th></tr></thead><tbody></tbody></table></div>
+</div>
+<p class="note">Ti restano: il prezzo delle carte meno la commissione. Non sono compresi la tua spedizione, l’imballaggio e le imposte sul reddito. CardTrader: tariffe per venditori UE iscritti da marzo 2026. La pagina di CardTrader non spiega come arrotonda, quindi può cambiare un centesimo. Euro e dollari non vengono convertiti.</p>
+<h2>Una carta in un ordine</h2>
+<p>Commissione in euro per una carta, con IVA al 22% sulla commissione CardTrader</p>
+<div class="scroll"><table><thead><tr><th>Prezzo della carta</th><th class="h">Cardmarket</th><th class="h">CardTrader, vendita diretta</th><th class="h">CardTrader Zero</th><th class="h">CardTrader 1-Day Ready</th></tr></thead><tbody><tr><td>0,10 €</td><td class="n">0,01 €</td><td class="n">0,01 €</td><td class="n">0,01 €</td><td class="n">0,09 €</td></tr><tr><td>0,50 €</td><td class="n">0,03 €</td><td class="n">0,04 €</td><td class="n">0,05 €</td><td class="n">0,26 €</td></tr><tr><td>1,00 €</td><td class="n">0,05 €</td><td class="n">0,06 €</td><td class="n">0,09 €</td><td class="n">0,50 €</td></tr><tr><td>2,00 €</td><td class="n">0,10 €</td><td class="n">0,13 €</td><td class="n">0,18 €</td><td class="n">0,61 €</td></tr><tr><td>5,00 €</td><td class="n">0,25 €</td><td class="n">0,33 €</td><td class="n">0,45 €</td><td class="n">1,01 €</td></tr><tr><td>10,00 €</td><td class="n">0,50 €</td><td class="n">0,65 €</td><td class="n">0,89 €</td><td class="n">1,59 €</td></tr><tr><td>20,00 €</td><td class="n">1,00 €</td><td class="n">1,29 €</td><td class="n">1,78 €</td><td class="n">2,20 €</td></tr><tr><td>50,00 €</td><td class="n">2,50 €</td><td class="n">3,23 €</td><td class="n">4,45 €</td><td class="n">5,49 €</td></tr><tr><td>100,00 €</td><td class="n">5,00 €</td><td class="n">6,47 €</td><td class="n">8,91 €</td><td class="n">10,98 €</td></tr><tr><td>500,00 €</td><td class="n">25,00 €</td><td class="n">32,33 €</td><td class="n">44,53 €</td><td class="n">54,90 €</td></tr></tbody></table></div>
+<p>Commissione in dollari per una carta, senza spedizione e imposta di vendita</p>
+<div class="scroll"><table><thead><tr><th>Prezzo della carta</th><th class="h">TCGplayer</th><th class="h">eBay.com</th></tr></thead><tbody><tr><td>0,50 $</td><td class="n">0,37 $</td><td class="n">0,37 $</td></tr><tr><td>1,00 $</td><td class="n">0,43 $</td><td class="n">0,43 $</td></tr><tr><td>2,00 $</td><td class="n">0,57 $</td><td class="n">0,57 $</td></tr><tr><td>5,00 $</td><td class="n">0,96 $</td><td class="n">0,96 $</td></tr><tr><td>10,00 $</td><td class="n">1,63 $</td><td class="n">1,63 $</td></tr><tr><td>20,00 $</td><td class="n">2,95 $</td><td class="n">3,05 $</td></tr><tr><td>50,00 $</td><td class="n">6,93 $</td><td class="n">7,03 $</td></tr><tr><td>100,00 $</td><td class="n">13,55 $</td><td class="n">13,65 $</td></tr><tr><td>500,00 $</td><td class="n">66,55 $</td><td class="n">66,65 $</td></tr></tbody></table></div>
+<h2>Domande</h2>
+<h3>Conviene di più vendere su Cardmarket o su CardTrader?</h3>
+<p>La commissione più bassa è quella di Cardmarket: 5% per articolo, IVA inclusa, arrotondata al centesimo superiore e al massimo 100 € per articolo. CardTrader trattiene il 5,3% sulla vendita diretta e aggiunge l’IVA: con IVA al 22%, il venditore paga circa il 6,5%. CardTrader Zero costa il 7,3% più IVA, circa l’8,9%.</p>
+<h3>Quanto costa CardTrader 1-Day Ready?</h3>
+<p>Per gli articoli caricati dal 1° dicembre 2026 la commissione dipende dal prezzo: 41% da 0,21 € a 1 €, 25% fino a 2 €, 16,5% fino a 5 €, 13% fino a 10 € e 9% oltre i 10 €, più IVA. Una carta da 1 € costa 0,50 € di commissione. Le carte da 0,20 € o meno non sono accettate.</p>
+<h3>Negli Stati Uniti costa meno TCGplayer o eBay?</h3>
+<p>Senza spedizione e imposta di vendita, fino a 10 $ costano uguale: 13,25% più 0,30 $. Oltre i 10 $ eBay aggiunge 0,40 $ invece di 0,30 $. eBay applica il 13,25% anche a spedizione e imposta, TCGplayer solo il 2,5%. TCGplayer limita la commissione a 75 $ per prodotto.</p>
+<h3>Ha senso vendere carte di valore molto basso?</h3>
+<p>Su Cardmarket e CardTrader la commissione minima è 0,01 €, quindi una carta da 0,10 € paga il 10%. Su TCGplayer ed eBay il problema sono gli 0,30 $ per ordine: di una sola carta da 0,35 $ non resta nulla. Venti carte da 1 $ costano 2,95 $ in un solo ordine su TCGplayer e 8,60 $ in venti ordini.</p>
+<h3>Dove posso vendere carte senza commissione?</h3>
+<p>I venditori privati non pagano commissioni di vendita su eBay.de all’interno della Germania. Opzioni aggiuntive, annunci e vendite in altri Paesi possono avere un costo.</p>
+<h3>E se vendevo già su CardTrader prima di marzo 2026?</h3>
+<p>I venditori attivi dell’UE pagano il 5,0% sulla vendita diretta e il 7,0% su CardTrader Zero, più IVA, fino al 31 dicembre 2026.</p>
+<ul><li><a href="https://restock.gg/it/tools/cardmarket-fee-calculator">Calcolatore delle commissioni Cardmarket con profitto</a></li><li><a href="https://restock.gg/it/blog/cardmarket-vs-cardtrader-for-sellers">Cardmarket o CardTrader: spedizione, pagamenti e regole</a></li><li><a href="https://restock.gg/it/features/cards">Gestisci le carte su Cardmarket e CardTrader in un’unica app</a></li></ul>
+<p>Pagine delle commissioni: <a href="https://www.cardmarket.com/en/Policies/Fees">Cardmarket</a>, <a href="https://static.cardtrader.com/en/pages/payments-fees-and-refunds">CardTrader</a>, <a href="https://help.tcgplayer.com/hc/en-us/articles/201357836-TCGplayer-Fees">TCGplayer</a>, <a href="https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822">eBay.com</a>, <a href="https://www.ebay.de/help/selling/fees-credits-invoices/gebhren-fr-private-verkufer?id=4822">eBay.de</a>. <a href="https://github.com/disable-0001/trading-card-fees/blob/main/card-fees.csv">CSV</a></p>
+</main>
+<footer><p>Creato da <a href="https://restock.gg/it">RestocksAIO</a>, un’app per rivenditori che mette in vendita carte su Cardmarket e CardTrader. RestocksAIO non è partner di nessuno dei quattro siti. Le commissioni cambiano: controlla la pagina delle commissioni prima di fissare i prezzi. <a href="https://github.com/disable-0001/trading-card-fees">GitHub</a></p></footer>
+<script type="module">
+import * as F from "../fees.js";
+const f = document.getElementById("f"), names = {"cardmarket":"Cardmarket","cardtrader":"CardTrader, vendita diretta","zero":"CardTrader Zero","ready":"CardTrader 1-Day Ready","tcgplayer":"TCGplayer, venditore livello 1–4","ebay":"eBay.com, senza negozio"};
+const num = (x) => Number(x.replace(/\s/g, "").replace(",", "."));
+const money = (x, cur) => new Intl.NumberFormat("it", { style: "currency", currency: cur, currencyDisplay: "narrowSymbol" }).format(x), pc = (x) => new Intl.NumberFormat("it", { style: "percent", maximumFractionDigits: 1 }).format(x);
+function show() {
+  const [p, n, v, s, t] = ["p", "n", "v", "s", "t"].map((k) => num(f[k].value)), ok = p > 0 && Number.isInteger(n) && n > 0 && v >= 0 && s >= 0 && t >= 0;
+  const put = (id, cur, list) => document.querySelector("#" + id + " tbody").replaceChildren(...(ok ? list : []).map(([k, fee]) => {
+    const tr = document.createElement("tr");
+    [names[k], money(fee, cur), money(n * p - fee, cur), pc(fee / (n * p))].forEach((x, i) => { const td = document.createElement("td"); td.textContent = x; if (i) td.className = "n"; tr.append(td); });
+    return tr;
+  }));
+  put("eu", "EUR", [["cardmarket", F.cardmarket(p, n)], ["cardtrader", F.cardtrader(p, n, v)], ["zero", F.zero(p, n, v)], ["ready", F.ready(p, n, v)]]);
+  put("us", "USD", [["tcgplayer", F.tcgplayer(p, n, s, t)], ["ebay", F.ebay(p, n, s, t)]]);
+}
+f.addEventListener("input", show); show();
+</script>
+</body>
+</html>

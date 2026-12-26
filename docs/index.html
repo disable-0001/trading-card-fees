@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading card fees: Cardmarket, CardTrader, TCGplayer and eBay compared</title>
+<meta name="description" content="Enter the price of a card and see what a seller keeps on Cardmarket, CardTrader, TCGplayer and eBay. For Pokémon, Magic, Yu-Gi-Oh! and other card games.">
+<link rel="canonical" href="https://disable-0001.github.io/trading-card-fees/">
+<link rel="alternate" hreflang="en" href="https://disable-0001.github.io/trading-card-fees/">
+<link rel="alternate" hreflang="de" href="https://disable-0001.github.io/trading-card-fees/de/">
+<link rel="alternate" hreflang="fr" href="https://disable-0001.github.io/trading-card-fees/fr/">
+<link rel="alternate" hreflang="es" href="https://disable-0001.github.io/trading-card-fees/es/">
+<link rel="alternate" hreflang="it" href="https://disable-0001.github.io/trading-card-fees/it/">
+<link rel="alternate" hreflang="x-default" href="https://disable-0001.github.io/trading-card-fees/">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Trading card fees: Cardmarket, CardTrader, TCGplayer and eBay compared","url":"https://disable-0001.github.io/trading-card-fees/","description":"Enter the price of a card and see what a seller keeps on Cardmarket, CardTrader, TCGplayer and eBay. For Pokémon, Magic, Yu-Gi-Oh! and other card games.","inLanguage":"en","applicationCategory":"FinanceApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"creator":{"@type":"Organization","name":"RestocksAIO","url":"https://restock.gg/"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Cardmarket or CardTrader cheaper for sellers?","acceptedAnswer":{"@type":"Answer","text":"Cardmarket. It takes 5% of each article with VAT included, rounded up to the next cent, and at most €100 for each article. CardTrader takes 5.3% of a direct sale and adds VAT, so with 21% VAT the seller pays about 6.4%. CardTrader Zero is 7.3% plus VAT, about 8.8%."}},{"@type":"Question","name":"What does CardTrader 1-Day Ready cost?","acceptedAnswer":{"@type":"Answer","text":"For items uploaded from 1 December 2026 the fee depends on the price: 41% from €0.21 to €1, 25% to €2, 16.5% to €5, 13% to €10 and 9% above €10, plus VAT. A card at €1 costs €0.50. Cards at €0.20 or less are not accepted."}},{"@type":"Question","name":"Is TCGplayer or eBay cheaper for cards?","acceptedAnswer":{"@type":"Answer","text":"Without shipping and sales tax, both take 13.25% plus $0.30 up to $10. Above $10 eBay adds $0.40 in place of $0.30. eBay also takes 13.25% of shipping and sales tax, and TCGplayer takes only 2.5% of them. TCGplayer limits its commission to $75 for each product."}},{"@type":"Question","name":"Is it worth it to sell very cheap cards?","acceptedAnswer":{"@type":"Answer","text":"On Cardmarket and CardTrader the smallest fee is €0.01, so a card at €0.10 costs 10%. On TCGplayer and eBay the $0.30 for each order is the problem: one card at $0.35 in its own order leaves nothing. Twenty cards at $1 in one order cost $2.95 on TCGplayer. In twenty orders they cost $8.60."}},{"@type":"Question","name":"Where can I sell cards without a fee?","acceptedAnswer":{"@type":"Answer","text":"Private sellers on eBay.de pay no selling fee inside Germany. Extra options, ads and sales to other countries can cost money."}},{"@type":"Question","name":"What if I already sold on CardTrader before March 2026?","acceptedAnswer":{"@type":"Answer","text":"Active sellers from the EU pay 5.0% for a direct sale and 7.0% for CardTrader Zero, plus VAT, until 31 December 2026."}}]}]</script>
+</head>
+<body>
+<nav><b>English</b> <a href="de/" lang="de" hreflang="de">Deutsch</a> <a href="fr/" lang="fr" hreflang="fr">Français</a> <a href="es/" lang="es" hreflang="es">Español</a> <a href="it/" lang="it" hreflang="it">Italiano</a></nav>
+<main>
+<h1>What does a card seller keep on each marketplace?</h1>
+<p>Of one card at €1, a seller keeps €0.95 on Cardmarket and €0.94 in a direct sale on CardTrader. In the United States, TCGplayer and eBay each take $0.43 of one card at $1, because both add at least $0.30 to each order. All fees were read on the pages of the four marketplaces on 26 December 2026.</p>
+<form id="f" onsubmit="return false">
+<label>Price of one card<input name="p" inputmode="decimal" value="2.50"></label>
+<label>Cards in the order<input name="n" inputmode="numeric" value="1"></label>
+<label>VAT on the CardTrader fee, %<input name="v" inputmode="decimal" value="21"></label>
+<label>Shipping that the buyer pays (US only)<input name="s" inputmode="decimal" value="0"></label>
+<label>Sales tax of the buyer, % (US only)<input name="t" inputmode="decimal" value="0"></label>
+</form>
+<div aria-live="polite">
+<h2>Europe, in euros</h2>
+<div class="scroll"><table id="eu"><thead><tr><th>Marketplace</th><th class="h">Fee</th><th class="h">You keep</th><th class="h">Fee in %</th></tr></thead><tbody></tbody></table></div>
+<h2>United States, in dollars</h2>
+<div class="scroll"><table id="us"><thead><tr><th>Marketplace</th><th class="h">Fee</th><th class="h">You keep</th><th class="h">Fee in %</th></tr></thead><tbody></tbody></table></div>
+</div>
+<p class="note">You keep: the price of the cards minus the fee. Your postage, packaging and income tax are not included. CardTrader: rates for EU sellers who joined from March 2026. The CardTrader page does not say how it rounds, so a cent can differ. Euros and dollars are not converted.</p>
+<h2>One card in one order</h2>
+<p>Fee in euros for one card, with 21% VAT on the CardTrader fee</p>
+<div class="scroll"><table><thead><tr><th>Card price</th><th class="h">Cardmarket</th><th class="h">CardTrader, direct sale</th><th class="h">CardTrader Zero</th><th class="h">CardTrader 1-Day Ready</th></tr></thead><tbody><tr><td>€0.10</td><td class="n">€0.01</td><td class="n">€0.01</td><td class="n">€0.01</td><td class="n">€0.09</td></tr><tr><td>€0.50</td><td class="n">€0.03</td><td class="n">€0.04</td><td class="n">€0.05</td><td class="n">€0.25</td></tr><tr><td>€1.00</td><td class="n">€0.05</td><td class="n">€0.06</td><td class="n">€0.08</td><td class="n">€0.50</td></tr><tr><td>€2.00</td><td class="n">€0.10</td><td class="n">€0.13</td><td class="n">€0.18</td><td class="n">€0.61</td></tr><tr><td>€5.00</td><td class="n">€0.25</td><td class="n">€0.33</td><td class="n">€0.45</td><td class="n">€1.00</td></tr><tr><td>€10.00</td><td class="n">€0.50</td><td class="n">€0.64</td><td class="n">€0.88</td><td class="n">€1.57</td></tr><tr><td>€20.00</td><td class="n">€1.00</td><td class="n">€1.28</td><td class="n">€1.77</td><td class="n">€2.18</td></tr><tr><td>€50.00</td><td class="n">€2.50</td><td class="n">€3.21</td><td class="n">€4.42</td><td class="n">€5.45</td></tr><tr><td>€100.00</td><td class="n">€5.00</td><td class="n">€6.41</td><td class="n">€8.83</td><td class="n">€10.89</td></tr><tr><td>€500.00</td><td class="n">€25.00</td><td class="n">€32.07</td><td class="n">€44.17</td><td class="n">€54.45</td></tr></tbody></table></div>
+<p>Fee in dollars for one card, without shipping and sales tax</p>
+<div class="scroll"><table><thead><tr><th>Card price</th><th class="h">TCGplayer</th><th class="h">eBay.com</th></tr></thead><tbody><tr><td>$0.50</td><td class="n">$0.37</td><td class="n">$0.37</td></tr><tr><td>$1.00</td><td class="n">$0.43</td><td class="n">$0.43</td></tr><tr><td>$2.00</td><td class="n">$0.57</td><td class="n">$0.57</td></tr><tr><td>$5.00</td><td class="n">$0.96</td><td class="n">$0.96</td></tr><tr><td>$10.00</td><td class="n">$1.63</td><td class="n">$1.63</td></tr><tr><td>$20.00</td><td class="n">$2.95</td><td class="n">$3.05</td></tr><tr><td>$50.00</td><td class="n">$6.93</td><td class="n">$7.03</td></tr><tr><td>$100.00</td><td class="n">$13.55</td><td class="n">$13.65</td></tr><tr><td>$500.00</td><td class="n">$66.55</td><td class="n">$66.65</td></tr></tbody></table></div>
+<h2>Questions</h2>
+<h3>Is Cardmarket or CardTrader cheaper for sellers?</h3>
+<p>Cardmarket. It takes 5% of each article with VAT included, rounded up to the next cent, and at most €100 for each article. CardTrader takes 5.3% of a direct sale and adds VAT, so with 21% VAT the seller pays about 6.4%. CardTrader Zero is 7.3% plus VAT, about 8.8%.</p>
+<h3>What does CardTrader 1-Day Ready cost?</h3>
+<p>For items uploaded from 1 December 2026 the fee depends on the price: 41% from €0.21 to €1, 25% to €2, 16.5% to €5, 13% to €10 and 9% above €10, plus VAT. A card at €1 costs €0.50. Cards at €0.20 or less are not accepted.</p>
+<h3>Is TCGplayer or eBay cheaper for cards?</h3>
+<p>Without shipping and sales tax, both take 13.25% plus $0.30 up to $10. Above $10 eBay adds $0.40 in place of $0.30. eBay also takes 13.25% of shipping and sales tax, and TCGplayer takes only 2.5% of them. TCGplayer limits its commission to $75 for each product.</p>
+<h3>Is it worth it to sell very cheap cards?</h3>
+<p>On Cardmarket and CardTrader the smallest fee is €0.01, so a card at €0.10 costs 10%. On TCGplayer and eBay the $0.30 for each order is the problem: one card at $0.35 in its own order leaves nothing. Twenty cards at $1 in one order cost $2.95 on TCGplayer. In twenty orders they cost $8.60.</p>
+<h3>Where can I sell cards without a fee?</h3>
+<p>Private sellers on eBay.de pay no selling fee inside Germany. Extra options, ads and sales to other countries can cost money.</p>
+<h3>What if I already sold on CardTrader before March 2026?</h3>
+<p>Active sellers from the EU pay 5.0% for a direct sale and 7.0% for CardTrader Zero, plus VAT, until 31 December 2026.</p>
+<ul><li><a href="https://restock.gg/tools/cardmarket-fee-calculator">Cardmarket fee calculator with profit</a></li><li><a href="https://restock.gg/blog/cardmarket-vs-cardtrader-for-sellers">Cardmarket or CardTrader: shipping, payout and rules</a></li><li><a href="https://restock.gg/features/cards">Manage Cardmarket and CardTrader stock in one app</a></li></ul>
+<p>Fee pages: <a href="https://www.cardmarket.com/en/Policies/Fees">Cardmarket</a>, <a href="https://static.cardtrader.com/en/pages/payments-fees-and-refunds">CardTrader</a>, <a href="https://help.tcgplayer.com/hc/en-us/articles/201357836-TCGplayer-Fees">TCGplayer</a>, <a href="https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822">eBay.com</a>, <a href="https://www.ebay.de/help/selling/fees-credits-invoices/gebhren-fr-private-verkufer?id=4822">eBay.de</a>. <a href="https://github.com/disable-0001/trading-card-fees/blob/main/card-fees.csv">CSV</a></p>
+</main>
+<footer><p>Made by <a href="https://restock.gg/">RestocksAIO</a>, an app for resellers that lists cards on Cardmarket and CardTrader. RestocksAIO is not a partner of the four marketplaces. Fees change: check the fee page before you set your prices. <a href="https://github.com/disable-0001/trading-card-fees">GitHub</a></p></footer>
+<script type="module">
+import * as F from "./fees.js";
+const f = document.getElementById("f"), names = {"cardmarket":"Cardmarket","cardtrader":"CardTrader, direct sale","zero":"CardTrader Zero","ready":"CardTrader 1-Day Ready","tcgplayer":"TCGplayer, seller level 1 to 4","ebay":"eBay.com, no store"};
+const num = (x) => Number(x.replace(/\s/g, "").replace(",", "."));
+const money = (x, cur) => new Intl.NumberFormat("en", { style: "currency", currency: cur, currencyDisplay: "narrowSymbol" }).format(x), pc = (x) => new Intl.NumberFormat("en", { style: "percent", maximumFractionDigits: 1 }).format(x);
+function show() {
+  const [p, n, v, s, t] = ["p", "n", "v", "s", "t"].map((k) => num(f[k].value)), ok = p > 0 && Number.isInteger(n) && n > 0 && v >= 0 && s >= 0 && t >= 0;
+  const put = (id, cur, list) => document.querySelector("#" + id + " tbody").replaceChildren(...(ok ? list : []).map(([k, fee]) => {
+    const tr = document.createElement("tr");
+    [names[k], money(fee, cur), money(n * p - fee, cur), pc(fee / (n * p))].forEach((x, i) => { const td = document.createElement("td"); td.textContent = x; if (i) td.className = "n"; tr.append(td); });
+    return tr;
+  }));
+  put("eu", "EUR", [["cardmarket", F.cardmarket(p, n)], ["cardtrader", F.cardtrader(p, n, v)], ["zero", F.zero(p, n, v)], ["ready", F.ready(p, n, v)]]);
+  put("us", "USD", [["tcgplayer", F.tcgplayer(p, n, s, t)], ["ebay", F.ebay(p, n, s, t)]]);
+}
+f.addEventListener("input", show); show();
+</script>
+</body>
+</html>
