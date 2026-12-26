@@ -15,10 +15,29 @@ We read the fees on the pages of the marketplaces on 26 December 2026.
 
 Private sellers on eBay.de pay no selling fee inside Germany ([eBay.de](https://www.ebay.de/help/selling/fees-credits-invoices/gebhren-fr-private-verkufer?id=4822)).
 
+## Spreadsheet for card sellers
+
+One row for each sale. The sheet calculates the fee, the payout, the profit and the ROI, and adds them up by marketplace and by month. The tab "Fees" holds each rate, and you can change it or add a marketplace.
+
+| Language | Google Sheets | Excel |
+|---|---|---|
+| English | [copy](https://docs.google.com/spreadsheets/d/1o1EKXdmX-BtPFh2dTZFLbp4gkpVehAWnbQgXsYyuhpM/copy) · [view](https://docs.google.com/spreadsheets/d/1o1EKXdmX-BtPFh2dTZFLbp4gkpVehAWnbQgXsYyuhpM/edit) | [card-seller-spreadsheet.xlsx](spreadsheet/card-seller-spreadsheet.xlsx) |
+| Deutsch | [copy](https://docs.google.com/spreadsheets/d/1XAzWy-ZmMWWGAdpdEI68xuSeQyOTV_D9XXOhn6k1RAE/copy) · [view](https://docs.google.com/spreadsheets/d/1XAzWy-ZmMWWGAdpdEI68xuSeQyOTV_D9XXOhn6k1RAE/edit) | [karten-verkauf-tabelle.xlsx](spreadsheet/karten-verkauf-tabelle.xlsx) |
+| Français | [copy](https://docs.google.com/spreadsheets/d/1tCuovNP3O8lWhQeIeGs3yqp1osJhAgstePahvP-_cHM/copy) · [view](https://docs.google.com/spreadsheets/d/1tCuovNP3O8lWhQeIeGs3yqp1osJhAgstePahvP-_cHM/edit) | [tableau-vente-cartes.xlsx](spreadsheet/tableau-vente-cartes.xlsx) |
+| Español | [copy](https://docs.google.com/spreadsheets/d/11Ur2Ri66X1BsUxxnGkU9BeD1tUjV-c5TaiGojG2X0H0/copy) · [view](https://docs.google.com/spreadsheets/d/11Ur2Ri66X1BsUxxnGkU9BeD1tUjV-c5TaiGojG2X0H0/edit) | [plantilla-venta-cartas.xlsx](spreadsheet/plantilla-venta-cartas.xlsx) |
+| Italiano | [copy](https://docs.google.com/spreadsheets/d/16UnTA1e0E6nkJQLTlCAqJMZIaKiQ_KJ2O2b_FLVyDDo/copy) · [view](https://docs.google.com/spreadsheets/d/16UnTA1e0E6nkJQLTlCAqJMZIaKiQ_KJ2O2b_FLVyDDo/edit) | [foglio-vendita-carte.xlsx](spreadsheet/foglio-vendita-carte.xlsx) |
+
+![Tab Cards: five example rows with cost, marketplace, price and the calculated fee, payout, profit and ROI](images/cards-tab.png)
+
+![Tab Summary: stock, sales, fees and profit, then a table by marketplace](images/summary-tab.png)
+
+The sheet does not include fees on the shipping and the sales tax of the buyer (TCGplayer and eBay.com), the lower eBay rate above $7,500 and the 1-Day Ready programme of CardTrader. The figures in the pictures are examples.
+
 ## Files
 
 - `docs/fees.js`: the fees as functions without dependencies. `import { cardmarket, cardtrader, zero, ready, tcgplayer, ebay } from "./docs/fees.js"`
 - `card-fees.csv`: the fee for one card at ten prices.
+- `spreadsheet/build.py`: writes the spreadsheets. We open and save them once in LibreOffice, so a preview shows the values.
 - `build.mjs`: checks the figures and writes the pages. Run `node build.mjs`.
 
 ## Related pages

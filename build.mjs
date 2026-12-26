@@ -68,6 +68,9 @@ ${table("us", t.th, [])}
 ${table("", [t.card, "Cardmarket", t.direct, t.zero, t.ready], EU.map((p) => [p, F.cardmarket(p), F.cardtrader(p, 1, t.vat), F.zero(p, 1, t.vat), F.ready(p, 1, t.vat)].map((x) => money(x, "EUR"))))}
 <p>${esc(t.exUs)}</p>
 ${table("", [t.card, "TCGplayer", "eBay.com"], US.map((p) => [p, F.tcgplayer(p), F.ebay(p)].map((x) => money(x, "USD"))))}
+<h2>${esc(t.sheet[2])}</h2>
+<p>${esc(t.sheet[3])}</p>
+<ul><li><a href="https://docs.google.com/spreadsheets/d/${t.sheet[0]}/copy">${esc(t.sheet[4])}</a></li><li><a href="https://docs.google.com/spreadsheets/d/${t.sheet[0]}/edit">${esc(t.sheet[5])}</a></li><li><a href="${REPO}/raw/main/spreadsheet/${t.sheet[1]}">${esc(t.sheet[6])}</a></li></ul>
 <h2>${esc(t.faqT)}</h2>
 ${faq.map(([q, a]) => `<h3>${esc(q)}</h3>\n<p>${esc(a)}</p>`).join("\n")}
 <ul><li><a href="${local}tools/cardmarket-fee-calculator">${esc(t.l1)}</a></li><li><a href="${local}blog/cardmarket-vs-cardtrader-for-sellers">${esc(t.l2)}</a></li><li><a href="${local}features/cards">${esc(t.l3)}</a></li></ul>
